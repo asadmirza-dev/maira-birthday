@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Maira birthday website
 
 1. Install Node.js (LTS).
@@ -8,3 +9,7 @@
 Video: public/videos/maira-avatar.mp4
 Audio: public/audio/
 Letter: src/components/BirthdayLetter.jsx
+=======
+# maira-birthday
+Birthday for maira api
+>>>>>>> 3c692272079b3651ee7413cdf2f76c62da1be971
